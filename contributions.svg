@@ -77,8 +77,8 @@
 <rect x="132" y="72" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="132" y="85" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="132" y="98" width="10" height="10" rx="2" fill="#39d353"/>
-<rect x="145" y="20" width="10" height="10" rx="2" fill="#39d353"/>
-<rect x="145" y="33" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="145" y="20" width="10" height="10" rx="2" fill="#26a641"/>
+<rect x="145" y="33" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="145" y="46" width="10" height="10" rx="2" fill="#0e4429"/>
 <rect x="145" y="59" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="145" y="72" width="10" height="10" rx="2" fill="#161b22"/>
@@ -207,7 +207,7 @@
 <rect x="379" y="33" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="379" y="46" width="10" height="10" rx="2" fill="#0e4429"/>
 <rect x="379" y="59" width="10" height="10" rx="2" fill="#0e4429"/>
-<rect x="379" y="72" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="379" y="72" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="379" y="85" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="379" y="98" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="392" y="20" width="10" height="10" rx="2" fill="#161b22"/>
@@ -220,7 +220,7 @@
 <rect x="405" y="20" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="405" y="33" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="405" y="46" width="10" height="10" rx="2" fill="#39d353"/>
-<rect x="405" y="59" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="405" y="59" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="405" y="72" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="405" y="85" width="10" height="10" rx="2" fill="#39d353"/>
 <rect x="405" y="98" width="10" height="10" rx="2" fill="#161b22"/>
@@ -241,7 +241,7 @@
 <rect x="444" y="20" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="444" y="33" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="444" y="46" width="10" height="10" rx="2" fill="#0e4429"/>
-<rect x="444" y="59" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="444" y="59" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="444" y="72" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="444" y="85" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="444" y="98" width="10" height="10" rx="2" fill="#161b22"/>
@@ -311,7 +311,7 @@
 <rect x="574" y="20" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="574" y="33" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="574" y="46" width="10" height="10" rx="2" fill="#26a641"/>
-<rect x="574" y="59" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="574" y="59" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="574" y="72" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="574" y="85" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="574" y="98" width="10" height="10" rx="2" fill="#161b22"/>
@@ -348,7 +348,7 @@
 <rect x="639" y="46" width="10" height="10" rx="2" fill="#0e4429"/>
 <rect x="639" y="59" width="10" height="10" rx="2" fill="#006d32"/>
 <rect x="639" y="72" width="10" height="10" rx="2" fill="#006d32"/>
-<rect x="639" y="85" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="639" y="85" width="10" height="10" rx="2" fill="#26a641"/>
 <rect x="639" y="98" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="652" y="20" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="652" y="33" width="10" height="10" rx="2" fill="#0e4429"/>
@@ -381,8 +381,9 @@
 <rect x="704" y="20" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="704" y="33" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="704" y="46" width="10" height="10" rx="2" fill="#161b22"/>
-<rect x="704" y="59" width="10" height="10" rx="2" fill="#161b22"/>
-<text x="28" y="127" fill="#8b949e" font-size="10">2,098 contributions in the last year across 3 accounts</text>
+<rect x="704" y="59" width="10" height="10" rx="2" fill="#39d353"/>
+<rect x="704" y="72" width="10" height="10" rx="2" fill="#0e4429"/>
+<text x="28" y="127" fill="#8b949e" font-size="10">2,146 contributions in the last year across 3 accounts</text>
 <text x="618" y="127" fill="#8b949e" font-size="10" text-anchor="end">Less</text>
 <rect x="622" y="119" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="635" y="119" width="10" height="10" rx="2" fill="#0e4429"/>
